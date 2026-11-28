@@ -1,0 +1,2 @@
+flagsmith>=6.3.0
+requests
